@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Highline Cattle | Breckenridge, MI</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+.hero {
+    background: linear-gradient(
+        rgba(0,0,0,0.45),
+        rgba(0,0,0,0.45)
+    ),
+    url('https://images.unsplash.com/photo-1500595046743-cd271d694d30');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.3rem;
+}
+
+nav {
+    background: #2e4a2b;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+    background: white;
+}
+
+section {
+    margin-bottom: 60px;
+}
+
+h2 {
+    color: #2e4a2b;
+    margin-bottom: 15px;
+}
+
+.image-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.image-section img {
+    width: 100%;
+    max-width: 520px;
+    border-radius: 6px;
+}
+
+.highlight {
+    background: #e6efe4;
+    padding: 20px;
+    border-left: 6px solid #2e4a2b;
+    margin-top: 25px;
+}
+
+.location {
+    background: linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ),
+    url('https://images.unsplash.com/photo-1601758123927-196bc1f43c4c');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+footer {
+    background: #1f331d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <h1>Highline Cattle</h1>
+    <p>Premium Cattle Feeding & Care • Breckenridge, Michigan</p>
+</div>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#care">Animal Care</a>
+    <a href="#feeding">Feeding Programs</a>
+    <a href="#why">Why Highline</a>
+    <a href="#location">Location</a>
+</nav>
+
+<div class="container">
+
+<section id="about">
+<h2>About Highline Cattle</h2>
+<p>
+Highline Cattle is a professionally managed cattle feedlot located in
+central Michigan. We specialize in responsible cattle care, efficient
+nutrition programs, and consistent performance results for cattle owners
+and partners.
+</p>
+
+<div class="image-section">
+<img src="https://images.unsplash.com/photo-1517849845537-4d257902454a" alt="Beef cattle in pasture">
+<img src="https://images.unsplash.com/photo-1598514982558-54f50f5c2a4c" alt="Cattle feedlot">
+</div>
+</section>
+
+<section id="care">
+<h2>Animal Care & Welfare</h2>
+<p>
+Animal welfare is our top priority. At Highline Cattle, we believe healthy,
+low-stress cattle are the foundation of profitability and sustainability.
+</p>
+
+<ul>
+<li>Daily pen inspections by trained staff</li>
+<li>Low-stress cattle handling techniques</li>
+<li>Clean pens with proper drainage and bedding</li>
+<li>24/7 access to clean, fresh water</li>
+<li>Veterinary-guided health and vaccination programs</li>
+</ul>
+
+<div class="highlight">
+<strong>Our Commitment:</strong> Proper care leads to better gains, lower health costs,
+and higher-quality cattle.
+</div>
+</section>
+
+<section id="feeding">
+<h2>Feeding & Nutrition Programs</h2>
+<p>
+We offer flexible feeding programs designed to match cattle type, market
+conditions, and owner goals.
+</p>
+
+<div class="image-section">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Cattle feeding">
+<img src="https://images.unsplash.com/photo-1600180758890-6b94519a8ba6" alt="Feed bunk cattle">
+</div>
+
+<ul>
+<li>Backgrounding and grower rations</li>
+<li>High-energy finishing programs</li>
+<li>Custom rations based on genetics and performance goals</li>
+<li>Grain and by-product-based feed options</li>
+<li>Performance tracking and feed efficiency monitoring</li>
+</ul>
+</section>
+
+<section id="why">
+<h2>Why Highline Cattle</h2>
+<p>
+Highline Cattle is more competitive than traditional feedlots because we
+combine hands-on management with data-driven decisions.
+</p>
+
+<ul>
+<li>Experienced, locally focused management</li>
+<li>Consistent feed efficiency and daily gains</li>
+<li>Lower morbidity through proactive health care</li>
+<li>Transparent communication with cattle owners</li>
+<li>Strategic location for Midwest cattle markets</li>
+</ul>
+
+<div class="highlight">
+<strong>The Highline Advantage:</strong> Better care, smarter feeding, stronger returns.
+</div>
+</section>
+
+</div>
+
+<div id="location" class="location">
+<h2>Located in Breckenridge, Michigan</h2>
+<p>
+Centrally located in Michigan, Highline Cattle benefits from strong
+transportation access, reliable feed sources, and a region known for
+agricultural excellence.
+</p>
+<p>
+📍 Breckenridge, MI
+</p>
+</div>
+
+<footer>
+<p>&copy; 2025 Highline Cattle • Breckenridge, MI</p>
+</footer>
+
+</body>
+</html>
